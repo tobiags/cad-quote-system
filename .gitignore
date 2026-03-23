@@ -1,0 +1,7 @@
+.claude/
+*.docx
+stitch/
+node_modules/
+.DS_Store
+Thumbs.db
+*.env
